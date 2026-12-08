@@ -1,0 +1,20 @@
+{
+  "name": "arqera_math",
+  "package": "arqera-math",
+  "version": "1.0.0",
+  "title": "مكتبة arqera_math — مكتبة arqera_math للغة APL للغة APL",
+  "description": "مكتبة arqera_math للغة APL. كلمات عربية للغة APL تلف حزمة arqera_math.",
+  "entry": "arqera_math_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "arqera-math"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "arqera_math"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-arqera_math"
+}
