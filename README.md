@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة arqera_math للغة APL
 
 مكتبة arqera_math للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `arqera_math`.
